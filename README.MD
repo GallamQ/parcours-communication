@@ -23,10 +23,10 @@ Au terme de ces trois années, il était temps de se lancer sur le marché profe
     <td><a href="https://www.chrh.be/"><img src="ASSETS/card-chr-huy.svg" alt="CHR de Huy"/></a></td>
     <td><a href="https://www.prehisto.museum/"><img src="ASSETS/card-prehistomuseum.svg" alt="Préhistomuseum"/></a></td>
   </tr>
+  <tr>
+    <td colspan="2" align="center"><a href="https://www.imagesante.be/fr/"><img src="ASSETS/card-imagesante.svg" alt="Enjeu ASBL — Festival Imagésanté" width="400"/></a></td>
+  </tr>
 </table>
-<p align="center">
-  <a href="https://www.imagesante.be/fr/"><img src="ASSETS/card-imagesante.svg" alt="Enjeu ASBL — Festival Imagésanté" width="400"/></a>
-</p>
 
 ---
 
