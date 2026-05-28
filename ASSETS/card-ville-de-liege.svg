@@ -1,0 +1,27 @@
+<svg width="400" height="140" viewBox="0 0 400 140" xmlns="http://www.w3.org/2000/svg">
+  <!-- Card background -->
+  <rect width="398" height="138" x="1" y="1" rx="8" fill="#eaeaea" stroke="#d0d0d0" stroke-width="1"/>
+
+  <!-- Bookmark icon (top-left) -->
+  <path d="M16 10 L16 30 L22 25 L28 30 L28 10 Z" fill="#4F049A"/>
+
+  <!-- Title -->
+  <text x="40" y="26" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#4F049A">Ville de Liège — Service Communication</text>
+
+  <!-- Subtitle -->
+  <text x="40" y="44" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#586069">Chargé de Communication · 2021–2023</text>
+
+  <!-- Separator line -->
+  <line x1="16" y1="56" x2="384" y2="56" stroke="#d0d0d0" stroke-width="1"/>
+
+  <!-- Activity lines -->
+  <text x="16" y="74" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#24292e">Contenus web · Community management · Coordination événementielle</text>
+  <text x="16" y="92" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#24292e">Outils de gestion · Encadrement de stagiaires · Journal trimestriel</text>
+
+  <!-- Bottom separator -->
+  <line x1="16" y1="106" x2="384" y2="106" stroke="#d0d0d0" stroke-width="1"/>
+
+  <!-- Tag dot + label -->
+  <circle cx="24" cy="122" r="5" fill="#4F049A"/>
+  <text x="34" y="126" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#586069">Communication</text>
+</svg>
