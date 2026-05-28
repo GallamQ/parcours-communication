@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/PARCOURS_COMMUNICATION.png" alt="Bannière Parcours en communication - Études & expériences" width="1000" height="250"/>
+  <img src="ASSETS/PARCOURS_COMMUNICATION.png" alt="Bannière Parcours en communication - Études & expériences" width="1000" height="250"/>
 </p>
 
 ---
@@ -20,12 +20,12 @@ Au terme de ces trois années, il était temps de se lancer sur le marché profe
 
 <table align="center" border="0" cellspacing="0" cellpadding="8">
   <tr>
-    <td><a href="https://www.chrh.be/"><img src="assets/card-chr-huy.svg" alt="CHR de Huy"/></a></td>
-    <td><a href="https://www.prehisto.museum/"><img src="assets/card-prehistomuseum.svg" alt="Préhistomuseum"/></a></td>
+    <td><a href="https://www.chrh.be/"><img src="ASSETS/card-chr-huy.svg" alt="CHR de Huy"/></a></td>
+    <td><a href="https://www.prehisto.museum/"><img src="ASSETS/card-prehistomuseum.svg" alt="Préhistomuseum"/></a></td>
   </tr>
 </table>
 <p align="center">
-  <a href="https://www.imagesante.be/fr/"><img src="assets/card-imagesante.svg" alt="Enjeu ASBL — Festival Imagésanté" width="400"/></a>
+  <a href="https://www.imagesante.be/fr/"><img src="ASSETS/card-imagesante.svg" alt="Enjeu ASBL — Festival Imagésanté" width="400"/></a>
 </p>
 
 ---
@@ -44,8 +44,8 @@ La fin de ce contrat a signé le début de grands changements dans ma carrière.
 
 <table align="center" border="0" cellspacing="0" cellpadding="8">
   <tr>
-    <td><a href="https://www.instagram.com/granaline/"><img src="assets/card-granaline.svg" alt="Granaline"/></a></td>
-    <td><a href="https://www.liege.be/"><img src="assets/card-ville-de-liege.svg" alt="Ville de Liège"/></a></td>
+    <td><a href="https://www.instagram.com/granaline/"><img src="ASSETS/card-granaline.svg" alt="Granaline"/></a></td>
+    <td><a href="https://www.liege.be/"><img src="ASSETS/card-ville-de-liege.svg" alt="Ville de Liège"/></a></td>
   </tr>
 </table>
 
